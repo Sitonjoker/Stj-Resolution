@@ -1,2 +1,2 @@
-# Stj-Resolution
+# Stjk-Resolution
 Resolution for the future me.
