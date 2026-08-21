@@ -1,3 +1,4 @@
 - Learn about Github 
 - Trial and error
 - Learn from WPU
+- Learning form Youtube Channel WPU Episode #3 Branching
